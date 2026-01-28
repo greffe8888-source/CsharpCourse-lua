@@ -1,0 +1,14 @@
+D:\Unity课程\Csharp核心\bin\Debug\net9.0\Csharp核心.exe
+D:\Unity课程\Csharp核心\bin\Debug\net9.0\Csharp核心.deps.json
+D:\Unity课程\Csharp核心\bin\Debug\net9.0\Csharp核心.runtimeconfig.json
+D:\Unity课程\Csharp核心\bin\Debug\net9.0\Csharp核心.dll
+D:\Unity课程\Csharp核心\bin\Debug\net9.0\Csharp核心.pdb
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.GeneratedMSBuildEditorConfig.editorconfig
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.AssemblyInfoInputs.cache
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.AssemblyInfo.cs
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.csproj.CoreCompileInputs.cache
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.dll
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\refint\Csharp核心.dll
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.pdb
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\Csharp核心.genruntimeconfig.cache
+D:\Unity课程\Csharp核心\obj\Debug\net9.0\ref\Csharp核心.dll

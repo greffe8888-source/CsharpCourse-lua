@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35527.113
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Csharp核心", "Csharp核心.csproj", "{D59AA967-4E5F-42B2-8355-902A5E23F230}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "C#进阶", "..\C#进阶\C#进阶.csproj", "{7C401391-465D-47D4-B8BC-A7B22BB82FC5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D59AA967-4E5F-42B2-8355-902A5E23F230}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D59AA967-4E5F-42B2-8355-902A5E23F230}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D59AA967-4E5F-42B2-8355-902A5E23F230}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D59AA967-4E5F-42B2-8355-902A5E23F230}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C401391-465D-47D4-B8BC-A7B22BB82FC5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C401391-465D-47D4-B8BC-A7B22BB82FC5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C401391-465D-47D4-B8BC-A7B22BB82FC5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C401391-465D-47D4-B8BC-A7B22BB82FC5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

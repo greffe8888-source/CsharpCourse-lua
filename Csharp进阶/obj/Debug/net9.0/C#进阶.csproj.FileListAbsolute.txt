@@ -1,0 +1,14 @@
+D:\Unity课程\Csharp进阶\bin\Debug\net9.0\C#进阶.exe
+D:\Unity课程\Csharp进阶\bin\Debug\net9.0\C#进阶.deps.json
+D:\Unity课程\Csharp进阶\bin\Debug\net9.0\C#进阶.runtimeconfig.json
+D:\Unity课程\Csharp进阶\bin\Debug\net9.0\C#进阶.dll
+D:\Unity课程\Csharp进阶\bin\Debug\net9.0\C#进阶.pdb
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.GeneratedMSBuildEditorConfig.editorconfig
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.AssemblyInfoInputs.cache
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.AssemblyInfo.cs
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.csproj.CoreCompileInputs.cache
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.dll
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\refint\C#进阶.dll
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.pdb
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\C#进阶.genruntimeconfig.cache
+D:\Unity课程\Csharp进阶\obj\Debug\net9.0\ref\C#进阶.dll

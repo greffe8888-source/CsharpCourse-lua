@@ -1,0 +1,14 @@
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.GeneratedMSBuildEditorConfig.editorconfig
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.AssemblyInfoInputs.cache
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.AssemblyInfo.cs
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.csproj.CoreCompileInputs.cache
+D:\Unity课程\Csharp基础\c#基础\bin\Debug\net9.0\c#基础.exe
+D:\Unity课程\Csharp基础\c#基础\bin\Debug\net9.0\c#基础.deps.json
+D:\Unity课程\Csharp基础\c#基础\bin\Debug\net9.0\c#基础.runtimeconfig.json
+D:\Unity课程\Csharp基础\c#基础\bin\Debug\net9.0\c#基础.dll
+D:\Unity课程\Csharp基础\c#基础\bin\Debug\net9.0\c#基础.pdb
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.dll
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\refint\c#基础.dll
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.pdb
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\c#基础.genruntimeconfig.cache
+D:\Unity课程\Csharp基础\c#基础\obj\Debug\net9.0\ref\c#基础.dll
