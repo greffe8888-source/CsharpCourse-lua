@@ -1,0 +1,14 @@
+D:\Unity课程\Csharp入门\3.2\bin\Debug\net6.0\3.2.exe
+D:\Unity课程\Csharp入门\3.2\bin\Debug\net6.0\3.2.deps.json
+D:\Unity课程\Csharp入门\3.2\bin\Debug\net6.0\3.2.runtimeconfig.json
+D:\Unity课程\Csharp入门\3.2\bin\Debug\net6.0\3.2.dll
+D:\Unity课程\Csharp入门\3.2\bin\Debug\net6.0\3.2.pdb
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.AssemblyInfoInputs.cache
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.AssemblyInfo.cs
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.csproj.CoreCompileInputs.cache
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.dll
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\refint\3.2.dll
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.pdb
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\3.2.genruntimeconfig.cache
+D:\Unity课程\Csharp入门\3.2\obj\Debug\net6.0\ref\3.2.dll
